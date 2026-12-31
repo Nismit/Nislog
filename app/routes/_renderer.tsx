@@ -1,7 +1,6 @@
 import { html } from "hono/html";
 import { Style } from "hono/css";
 import { jsxRenderer } from "hono/jsx-renderer";
-import { Script } from "honox/server";
 import { SITE_NAME } from "#/consts";
 import { Meta } from "#/components/Meta";
 import { Layout } from "#/components/Layout";
@@ -35,7 +34,6 @@ export default jsxRenderer(({ children, title, post, noIndex }) => {
 
               gtag("config", "${GA_TRACKING_ID}");
             </script>`}
-        <Script src="/app/client.ts" async />
         <Style />
       </head>
       <body>

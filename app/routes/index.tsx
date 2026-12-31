@@ -1,4 +1,4 @@
-import { createRoute } from "honox/factory";
+import { createRoute } from "#/lib/factory";
 import PostType from "#/types/post";
 import { getAllPosts, getAllTags } from "#/lib/posts";
 import { MAX_DISPLAY_ITEM, DEFAULT_FIELDS } from "#/consts";
