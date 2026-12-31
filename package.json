@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/Nismit/Nislog#readme",
   "dependencies": {
-    "hono": "^5.0.5",
+    "hono": "^5.0.6",
     "honox": "^0.1.64"
   },
   "devDependencies": {
