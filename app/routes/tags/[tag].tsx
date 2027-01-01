@@ -1,5 +1,5 @@
 import { ssgParams } from "hono/ssg";
-import { createRoute } from "honox/factory";
+import { createRoute } from "#/lib/factory";
 import { DEFAULT_FIELDS } from "#/consts";
 import PostType from "#/types/post";
 import { getAllTags, getPostsFromTag } from "#/lib/posts";

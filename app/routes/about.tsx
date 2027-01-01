@@ -1,4 +1,4 @@
-import { createRoute } from "honox/factory";
+import { createRoute } from "#/lib/factory";
 import PostType from "#/types/post";
 import { DEFAULT_FIELDS } from "#/consts";
 import { markdownParser } from "#/lib/parser";

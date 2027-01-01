@@ -1,4 +1,4 @@
-import { createRoute } from "honox/factory";
+import { createRoute } from "#/lib/factory";
 import { getAllPosts } from "#/lib/posts";
 import { SITE_NAME, SITE_DESCRIPTION, BASE_PATH } from "#/consts";
 

@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "npm run prebuild && vite dev",
-    "build": "npm run prebuild && vite build --mode client && NODE_ENV='production' && vite build",
+    "build": "npm run prebuild && vite build",
     "prebuild": "node ./app/build.js",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
@@ -23,10 +23,10 @@
   },
   "homepage": "https://github.com/Nismit/Nislog#readme",
   "dependencies": {
-    "hono": "^5.0.6",
-    "honox": "^0.1.64"
+    "hono": "^5.0.6"
   },
   "devDependencies": {
+    "@hono/vite-dev-server": "^0.27.0",
     "@hono/vite-ssg": "0.3.1",
     "@playwright/test": "^1.66.1",
     "@types/mdast": "^4.0.4",

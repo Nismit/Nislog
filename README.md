@@ -2,4 +2,4 @@
 
 Personal Blog
 
-- Hono + HonoX
+- Hono + Vite (SSG)
